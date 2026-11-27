@@ -282,3 +282,4 @@ Documented deliberately, for transparency:
   re-assignment path beyond the nightly sync job.
 - Real-time storage into Qdrant is fire-and-forget; failures are caught and logged, with
   the nightly `sync-resolved-tickets.js` job as the reconciliation backstop.
+  
